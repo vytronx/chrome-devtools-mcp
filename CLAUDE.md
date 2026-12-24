@@ -32,6 +32,21 @@ aqui cada decisão nova.
 - São 4 por semana, e quem faz as tábuas aceita aparecer. Primeiro plano
   entregue: madeira bruta até a tábua, quem faz, óleo na madeira seca, mesa
   pronta e como pedir.
+- Os roteiros ficam na página privada "Vídeos da semana", feita para celular e
+  computador. No celular tem três partes: Vídeos, Gravar e Dicas. As cenas
+  marcadas aparecem nos dois aparelhos.
+- Cada vídeo tem todas as falas, o texto na tela, a legenda e três ganchos para
+  escolher. O usuário quer frases curtas: a maior tem 8 palavras.
+- Ganchos recomendados:
+  - "Parece lenha, né? Espera eu terminar."
+  - "Você sabe quem fez a sua tábua? Essa aqui fui eu."
+  - "Não passa óleo de soja na sua tábua."
+  - "No prato é só queijo. Olha na tábua."
+- Gancho tem que ser verdade. Não inventar número, depoimento nem história de
+  quem faz. O vídeo 2 tem três respostas que só quem faz sabe, preenchidas na
+  própria página. Não anotar essas respostas aqui.
+- Óleo recomendado: mineral, de grau alimentício. Óleo de cozinha estraga e
+  deixa cheiro (extensões das universidades do Maine e do Kentucky).
 - Skills principais: 16 do pacote social-media-skills/skills (MIT, commit
   f28cef2), lidas por alto e copiadas para ~/.claude/skills em 24/12/2026:
   brand-profile, content-pillars, idea-generation-and-ideation,
@@ -67,10 +82,12 @@ aqui cada decisão nova.
   Cloudflare Workers com banco D1. O código não está neste repositório: foi
   entregue em zip. Falta um repositório privado para ele.
 - Imagens, nomes, medidas e preços são de teste.
+- Ajustada para celular em 24/12/2026: topo, carrinho e painel, conferidos em
+  telas de 320, 360 e 390 pixels. O zip foi entregue de novo.
 
 ## Próximos passos
 
 1. Definir quantas tábuas por lote, prazo, preços e frete.
 2. Trocar os desenhos por fotos de verdade.
-3. Gravar os 4 vídeos.
+3. Preencher as três respostas do vídeo 2 e gravar os 4 vídeos.
 4. Publicar a loja e ligar o domínio.
