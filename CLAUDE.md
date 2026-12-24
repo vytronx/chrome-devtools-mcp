@@ -13,8 +13,8 @@ aqui cada decisão nova.
   chique.
 - Logo: pica-pau de topete virado para a direita, dentro de um círculo aberto
   embaixo à esquerda, com o nome em letra cursiva. Preto no branco.
-- Foto de perfil: o usuário pediu a versão só com o pica-pau, sem o nome.
-  Prompt para o Gemini entregue; resultado ainda não aprovado.
+- Foto de perfil: só o pica-pau, sem o nome. A logo foi passada para vetor a
+  partir da imagem original, então o prompt do Gemini não é mais necessário.
 
 ## Instagram (sugestões, ainda sem escolha do usuário)
 
@@ -29,6 +29,9 @@ aqui cada decisão nova.
 
 - O usuário vai gravar à mão, com câmera. Não usar vídeo gerado por IA.
 - Quer plano para uma semana inteira, com roteiro e cenas.
+- São 4 por semana, e quem faz as tábuas aceita aparecer. Primeiro plano
+  entregue: madeira bruta até a tábua, quem faz, óleo na madeira seca, mesa
+  pronta e como pedir.
 - Skills principais: 16 do pacote social-media-skills/skills (MIT, commit
   f28cef2), lidas por alto e copiadas para ~/.claude/skills em 24/12/2026:
   brand-profile, content-pillars, idea-generation-and-ideation,
@@ -49,17 +52,25 @@ aqui cada decisão nova.
 
 ## Site
 
-- Fazer um site da marca. O usuário ainda vai dizer o que quer dentro dele.
-- Não pode ter cara de IA. Usar frontend-design (já instalada). Reforço
-  possível: Nutlope/hallmark (MIT), ainda não lida nem instalada.
-- Hospedagem recomendada: Cloudflare Pages se for site vitrine com botão de
-  WhatsApp. Hostinger se quiserem painel e suporte em português.
-  Shopify se precisar de carrinho e pagamento.
-- Hostinger Premium em 24/12/2026: R$ 10,99/mês pagando 48 meses de uma vez
-  (R$ 527,52); renova a R$ 38,99/mês.
+- É uma loja com controle por lote, para não sobrecarregar quem faz as tábuas.
+  Referência: o jeito de comprar das lojas grandes.
+- Cada tábua ocupa uma vaga. O lote tem número de vagas, último dia para pedir
+  e prazo de envio. Lotou, o pedido vai para o próximo lote ou para a lista de
+  espera, que é chamada por ordem de chegada.
+- O pedido é feito no site. Depois, o cliente toca em um botão e a mensagem
+  chega no WhatsApp da loja.
+- Pagamento e frete ainda não foram decididos. Por enquanto são combinados no
+  WhatsApp.
+- Não pode ter cara de IA. Usar frontend-design. Visual atual: branco, preto,
+  roxo e amarelo, com o lote desenhado como tábua de blocos.
+- Primeira versão pronta e testada: loja, acompanhamento e painel, feita para
+  Cloudflare Workers com banco D1. O código não está neste repositório: foi
+  entregue em zip. Falta um repositório privado para ele.
+- Imagens, nomes, medidas e preços são de teste.
 
 ## Próximos passos
 
-1. Usuário diz o que quer no site.
-2. Montar o plano de vídeos da semana.
-3. Montar o site e publicar.
+1. Definir quantas tábuas por lote, prazo, preços e frete.
+2. Trocar os desenhos por fotos de verdade.
+3. Gravar os 4 vídeos.
+4. Publicar a loja e ligar o domínio.
