@@ -29,11 +29,20 @@ aqui cada decisão nova.
 
 - O usuário vai gravar à mão, com câmera. Não usar vídeo gerado por IA.
 - Quer plano para uma semana inteira, com roteiro e cenas.
-- Já instaladas: small-business:social-content-engine (calendário),
-  viral-hook-creator (ganchos), brand-copywriter (texto). Nenhuma é de
-  diretor de vídeo.
-- GitHub, favorita: social-media-skills/skills (MIT, 106 skills de redes
-  sociais). Conteúdo ainda não lido nem instalado.
+- Skills principais: 16 do pacote social-media-skills/skills (MIT, commit
+  f28cef2), lidas por alto e copiadas para ~/.claude/skills em 24/12/2026:
+  brand-profile, content-pillars, idea-generation-and-ideation,
+  content-calendar, batch-content-plan, scripting-and-storyboarding,
+  short-form-video-script, reels-script, hook-writer,
+  talking-head-and-piece-to-camera, behind-the-scenes-and-founder,
+  storytelling-and-narrative, capcut, caption-writer,
+  instagram-reels-publishing, instagram-growth.
+- Essa pasta não vai junto com o repositório. Em sessão nova, conferir se as
+  skills existem e, se não, copiar de novo.
+- Elas citam o WoopSocial, um serviço externo de agendar posts. Ignorar: não é
+  usado aqui.
+- Ordem: brand-profile, content-pillars, batch-content-plan, reels-script e
+  scripting-and-storyboarding (cenas e lista de tomadas).
 - GitHub, descartada como principal: Vitali2011/video-creative-director-skill
   (MIT). Lida: é feita para vídeo de IA. Só os guias de ideias e de ganchos
   servem.
