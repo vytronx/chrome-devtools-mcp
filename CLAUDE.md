@@ -102,8 +102,15 @@ aqui cada decisão nova.
   também são de teste.
 - No painel dá para mandar fotos, escolher a tábua da capa e copiar o link de
   cada tábua.
-- Feita para Cloudflare Workers com banco D1. O código não está neste
-  repositório: é entregue em zip. Falta um repositório privado para ele.
+- O usuário vai publicar no Cloudflare Pages, arrastando um zip pelo site. O
+  zip é gerado por `gerar-pages.mjs`: o servidor vai em um arquivo só e as
+  tabelas se criam sozinhas na primeira visita. Também roda em Cloudflare
+  Workers, pelo terminal. Usa banco D1.
+- O código não está neste repositório: é entregue em zip. Falta um repositório
+  privado para ele.
+- O painel do dono é só para o usuário, com senha. A loja não mostra link para
+  ele: abre em `/#painel`. A senha é criada pelo usuário no Cloudflare, na
+  variável `PAINEL_SENHA`. Nunca pedir nem anotar essa senha.
 - Antes de vender, o rodapé precisa de nome ou razão social, CPF ou CNPJ,
   endereço e contato (Decreto 7.962/2013). A devolução em 7 dias já está no
   site (Código de Defesa do Consumidor, artigo 49).
@@ -115,4 +122,5 @@ aqui cada decisão nova.
 2. Tirar fotos das tábuas e trocar as imagens de teste pelo painel.
 3. Preencher as três respostas do vídeo 2 e gravar os 4 vídeos.
 4. Decidir se entra Pix no site, para a pessoa pagar na hora.
-5. Publicar a loja e ligar o domínio.
+5. Arrastar o zip no Cloudflare Pages, ligar o banco e a senha, e depois o
+   domínio.
