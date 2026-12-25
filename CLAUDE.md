@@ -35,6 +35,8 @@ aqui cada decisão nova.
 - Os roteiros ficam na página privada "Vídeos da semana", feita para celular e
   computador. No celular tem três partes: Vídeos, Gravar e Dicas. As cenas
   marcadas aparecem nos dois aparelhos.
+- A página usa o mesmo visual da loja, com os desenhos em preto e branco, como
+  storyboard.
 - Cada vídeo tem todas as falas, o texto na tela, a legenda e três ganchos para
   escolher. O usuário quer frases curtas: a maior tem 8 palavras.
 - Ganchos recomendados:
@@ -76,18 +78,36 @@ aqui cada decisão nova.
   chega no WhatsApp da loja.
 - Pagamento e frete ainda não foram decididos. Por enquanto são combinados no
   WhatsApp.
-- Não pode ter cara de IA. Usar frontend-design. Visual atual: branco, preto,
-  roxo e amarelo, com o lote desenhado como tábua de blocos.
-- Primeira versão pronta e testada: loja, acompanhamento e painel, feita para
-  Cloudflare Workers com banco D1. O código não está neste repositório: foi
-  entregue em zip. Falta um repositório privado para ele.
-- Imagens, nomes, medidas e preços são de teste.
-- Ajustada para celular em 24/12/2026: topo, carrinho e painel, conferidos em
-  telas de 320, 360 e 390 pixels. O zip foi entregue de novo.
+- Não pode ter cara de IA, e tem que parecer bem profissional. Usar
+  frontend-design. A primeira versão foi reprovada por isso: tinha desenhos no
+  lugar de fotos, título gigante e blocos roxos e amarelos.
+- Visual atual, refeito do zero em 25/12/2026: página branca, fotos grandes,
+  letras pretas, botões marrom-escuros e a letra Alegreya Sans. Jeito de loja
+  grande, como Tok&Stok e Tramontina.
+- A pessoa tem que poder comprar assim que entra: tábua, preço e botão Comprar
+  aparecem na primeira tela. Comprar já abre o pedido, com três campos. Os
+  vídeos e o Instagram vêm antes, e cada tábua tem link próprio para os posts.
+- Todo botão tem animação: a cor nasce onde a pessoa encosta e se espalha, o
+  botão afunda no toque, mostra que está carregando e confirma com um certo.
+  Animação nunca atrasa a compra.
+- Só escassez de verdade: as vagas e datas vêm do lote. Não inventar avaliação,
+  número de vendas nem desconto.
+- As imagens são de teste, montadas em 3D no Blender com texturas e objetos
+  livres (CC0) do Poly Haven. Não são fotos das tábuas. Nomes, medidas e preços
+  também são de teste.
+- No painel dá para mandar fotos, escolher a tábua da capa e copiar o link de
+  cada tábua.
+- Feita para Cloudflare Workers com banco D1. O código não está neste
+  repositório: é entregue em zip. Falta um repositório privado para ele.
+- Antes de vender, o rodapé precisa de nome ou razão social, CPF ou CNPJ,
+  endereço e contato (Decreto 7.962/2013). A devolução em 7 dias já está no
+  site (Código de Defesa do Consumidor, artigo 49).
+- Conferida em telas de 320 a 1600 pixels, nunca em um aparelho de verdade.
 
 ## Próximos passos
 
 1. Definir quantas tábuas por lote, prazo, preços e frete.
-2. Trocar os desenhos por fotos de verdade.
+2. Tirar fotos das tábuas e trocar as imagens de teste pelo painel.
 3. Preencher as três respostas do vídeo 2 e gravar os 4 vídeos.
-4. Publicar a loja e ligar o domínio.
+4. Decidir se entra Pix no site, para a pessoa pagar na hora.
+5. Publicar a loja e ligar o domínio.
