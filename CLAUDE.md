@@ -84,6 +84,11 @@ aqui cada decisão nova.
 - Visual atual, refeito do zero em 25/12/2026: página branca, fotos grandes,
   letras pretas, botões marrom-escuros e a letra Alegreya Sans. Jeito de loja
   grande, como Tok&Stok e Tramontina.
+- Cantos arredondados em tudo, pedido do usuário em 25/12/2026: passa mais
+  cuidado e fica mais sofisticado. Meio arredondados, sem virar bola: 12 a 14
+  pixels em botões e campos, 20 em fotos e caixas, 28 nos painéis que deslizam.
+  Só fica reto o que vai de ponta a ponta da tela. Vale também para a página
+  dos vídeos.
 - A pessoa tem que poder comprar assim que entra: tábua, preço e botão Comprar
   aparecem na primeira tela. Comprar já abre o pedido, com três campos. Os
   vídeos e o Instagram vêm antes, e cada tábua tem link próprio para os posts.
